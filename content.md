@@ -22,7 +22,7 @@ $$
 Because the indefinite integral represents a family of functions differing by a constant, when we evaluate the definite integral, the constant cancels out. For example, the definite integral of $f(x) = x^2$ from $a$ to $b$ is:
 
 $$
-\int_a^b x^2 \text{d}x &=\left[\frac{x^3}{3} + c\right]_a^b
+\int_a^b x^2 \text{d}x &=\left[\frac{x^3}{3} + c\right]_a^b\\
 & =\frac{b^3}{3} - \frac{a^3}{3}
 $$
 
