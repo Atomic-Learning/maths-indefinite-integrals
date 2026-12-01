@@ -13,13 +13,13 @@ The constant term $c$ represents an arbitrary constant, as the derivative of any
 If $F(x)$ is an indefinite integral of $f(x)$, then the definite integral of $f(x)$ from $a$ to $b$ is given by:
 
 $$
-\int_a^b f(x) \text{d}x &=\big[F(x)\big]_a^b\\
+\int_a^b f(x) \text{d}x &=\left[F(x)\right]_a^b\\
 & =F(b) - F(a)
 $$
 
 Because the indefinite integral represents a family of functions differing by a constant, when we evaluate the definite integral, the constant cancels out. For example, the definite integral of $f(x) = x^2$ from $a$ to $b$ is:
 
 $$
-\int_a^b x^2 \text{d}x &=\big[\frac{x^3}{3} + c\big]_a^b
+\int_a^b x^2 \text{d}x &=\left[\frac{x^3}{3} + c\right]_a^b
 & =\frac{b^3}{3} - \frac{a^3}{3}
 $$
