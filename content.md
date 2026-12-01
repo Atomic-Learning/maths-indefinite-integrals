@@ -4,6 +4,8 @@ $$
 \int x^2 \text{d}x = \frac{x^3}{3} + c
 $$
 
+In this notation, the symbol $\int$ lacks bounds, indicating it signifies an indefinite integral rather than a definite integral. 
+
 You would say "the indefinite integral of $x^2$ with respect to $x$ is $\frac{x^3}{3} + c$."
 
 The constant term $c$ represents an arbitrary constant, as the derivative of any constant is zero. This is reason why we describe the indefinite integral as a family of functions, rather than a single function, as $c$ can take any value.
