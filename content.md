@@ -19,6 +19,8 @@ $$
 & =F(b) - F(a)
 $$
 
+The square bracket notation $\left[F(x)\right]_a^b$ indicates that we evaluate the indefinite integral at the upper limit $b$ and subtract its value at the lower limit $a$.
+
 Because the indefinite integral represents a family of functions differing by a constant, when we evaluate the definite integral, the constant cancels out. For example, the definite integral of $f(x) = x^2$ from $a$ to $b$ is:
 
 $$
