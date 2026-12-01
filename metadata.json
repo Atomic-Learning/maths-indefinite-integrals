@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Indefinite Integrals",
+    "slug": "maths-indefinite-integrals",
+    "description": "Introduces the concept of an indefinite integrals as the anti-derivative of a function and links it to the definite integral of a function.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "maths-definite-integrals",
+        "maths-differentiating-polynomials"
     ],
     "related": [
-        "",
-        ""
     ]
 }
