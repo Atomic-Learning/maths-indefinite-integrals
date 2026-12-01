@@ -23,3 +23,5 @@ $$
 \int_a^b x^2 \text{d}x &=\left[\frac{x^3}{3} + c\right]_a^b
 & =\frac{b^3}{3} - \frac{a^3}{3}
 $$
+
+As a result, it is common to leave out the constant term $c$ when writing indefinite integrals within the square brackets of definite integrals.
