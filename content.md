@@ -4,6 +4,8 @@ $$
 \int x^2 \text{d}x = \frac{x^3}{3} + c
 $$
 
+You would say "the indefinite integral of $x^2$ with respect to $x$ is $\frac{x^3}{3} + c$."
+
 The constant term $c$ represents an arbitrary constant, as the derivative of any constant is zero. This is reason why we describe the indefinite integral as a family of functions, rather than a single function, as $c$ can take any value.
 
 # The Link to Definite Integrals
@@ -11,7 +13,7 @@ The constant term $c$ represents an arbitrary constant, as the derivative of any
 If $F(x)$ is an indefinite integral of $f(x)$, then the definite integral of $f(x)$ from $a$ to $b$ is given by:
 
 $$
-\int_a^b f(x) \text{d}x &=\big[F(x)\big]_a^b
+\int_a^b f(x) \text{d}x &=\big[F(x)\big]_a^b//
 & =F(b) - F(a)
 $$
 
