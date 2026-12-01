@@ -13,7 +13,7 @@ The constant term $c$ represents an arbitrary constant, as the derivative of any
 If $F(x)$ is an indefinite integral of $f(x)$, then the definite integral of $f(x)$ from $a$ to $b$ is given by:
 
 $$
-\int_a^b f(x) \text{d}x &=\big[F(x)\big]_a^b//
+\int_a^b f(x) \text{d}x &=\big[F(x)\big]_a^b\\
 & =F(b) - F(a)
 $$
 
